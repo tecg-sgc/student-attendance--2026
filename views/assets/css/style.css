@@ -1,0 +1,430 @@
+/*** RESET GLOBAL + VARIABLES CSS ***/
+/* --- RESET GLOBAL --- */
+*:where(:not(html, iframe, canvas, img, svg, video, audio):not(svg *, symbol *)) {
+    all: unset;
+    display: revert;
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+html {
+    -moz-text-size-adjust: none;
+    -webkit-text-size-adjust: none;
+    text-size-adjust: none;
+    scroll-behavior: smooth;
+}
+
+a, button {
+    cursor: revert;
+}
+
+ol, ul, menu, summary {
+    list-style: none;
+}
+
+ol {
+    counter-reset: revert;
+}
+
+img {
+    max-inline-size: 100%;
+    max-block-size: 100%;
+}
+
+table {
+    border-collapse: collapse;
+}
+
+input, textarea {
+    -webkit-user-select: auto;
+}
+
+textarea {
+    white-space: revert;
+}
+
+meter {
+    -webkit-appearance: revert;
+    appearance: revert;
+}
+
+:where(pre) {
+    all: revert;
+    box-sizing: border-box;
+}
+
+::placeholder {
+    color: unset;
+}
+
+:where([hidden]) {
+    display: none;
+}
+
+:where([contenteditable]:not([contenteditable="false"])) {
+    -moz-user-modify: read-write;
+    -webkit-user-modify: read-write;
+    overflow-wrap: break-word;
+    -webkit-line-break: after-white-space;
+    -webkit-user-select: auto;
+}
+
+:where([draggable="true"]) {
+    -webkit-user-drag: element;
+}
+
+:where(dialog:modal) {
+    all: revert;
+    box-sizing: border-box;
+}
+
+::-webkit-details-marker {
+    display: none;
+}
+
+:root {
+    --color-primary: #194fc6;
+    --color-secondary: #222;
+    --color-light: #f5f5f5;
+    --color-medium: #777;
+    --color-text: #222;
+    --color-text-light: #fff;
+    --font-main: "Helvetica Neue", Arial, sans-serif;
+    --font-size-base: 16px;
+    --font-size-h1: 2rem;
+    --font-size-h2: 1.2rem;
+    --space-xs: 0.25rem;
+    --space-sm: 0.5rem;
+    --space-md: 1rem;
+    --space-lg: 2rem;
+    --radius: 6px;
+    --transition-speed: 0.3s;
+}
+
+body {
+    font-family: var(--font-main);
+    background-color: var(--color-light);
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    text-decoration: underline;
+}
+
+abbr {
+    text-decoration: none;
+    border-bottom: 1px dotted var(--color-primary);
+    cursor: help;
+}
+
+input[type="checkbox"] {
+    all: revert;
+    margin-right: var(--space-sm);
+    transform: scale(1.2);
+    cursor: pointer;
+}
+
+button {
+    display: block;
+    width: 100%;
+    margin-top: var(--space-lg);
+    background-color: var(--color-primary);
+    color: var(--color-text-light);
+    border: none;
+    padding: var(--space-md);
+    font-size: var(--font-size-base);
+    border-radius: var(--radius);
+    cursor: pointer;
+    transition: background-color var(--transition-speed) ease;
+}
+
+button:hover {
+    background-color: var(--color-primary);
+}
+
+
+.hidden {
+    position: absolute !important;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    clip-path: inset(50%);
+    white-space: nowrap;
+    border: 0;
+}
+
+
+main {
+    margin: var(--space-lg) auto;
+    background-color: var(--color-text-light);
+    padding: var(--space-lg);
+    border-radius: var(--radius);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    width: clamp(300px, 90%, 950px);
+}
+
+main h1 {
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+
+.student-list {
+    list-style: none;
+    padding: 0;
+}
+
+.student-list li {
+    margin: var(--space-sm) 0;
+    display: flex;
+    align-items: center;
+}
+
+.student-list label {
+    flex: 1;
+    cursor: pointer;
+}
+
+
+.currentStudent {
+    margin-top: var(--space-lg);
+    border: 1px solid var(--color-primary);
+    border-radius: var(--radius);
+    padding: var(--space-md);
+    color: var(--color-primary);;
+}
+
+.layout {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.page-nav {
+    order: -1;
+}
+
+.page-header {
+    background: var(--color-primary);
+    color: var(--color-text-light);
+    padding: var(--space-lg) 0;
+    text-align: center;
+}
+
+.page-header h1 {
+    font-size: var(--font-size-h1);
+    margin: 0;
+}
+
+.page-main {
+    flex-grow: 1;
+}
+
+.page-footer {
+    text-align: center;
+    padding: var(--space-md);
+    color: var(--color-secondary);
+    font-size: 0.9rem;
+}
+
+.page-nav {
+    background: var(--color-primary);
+}
+
+.page-nav ul {
+    display: flex;
+    justify-content: center;
+    gap: var(--space-md);
+    padding: 0;
+    margin: 0;
+}
+
+.page-nav a {
+    color: var(--color-text-light);
+    text-decoration: none;
+    padding: var(--space-md) var(--space-lg);
+    margin: var(--space-sm) var(--space-lg);
+    border-radius: var(--radius);
+    transition: background-color var(--transition-speed);
+    display: block;
+}
+
+.page-nav a:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+.page-nav a.active {
+    background-color: rgba(255, 255, 255, 0.25);
+    font-weight: bold;
+}
+
+.school-stats {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-md);
+    margin-top: var(--space-lg);
+    padding: 0;
+}
+
+.school-stats > div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--space-md);
+    border-radius: var(--radius);
+    background-color: var(--color-light);
+    border-left: 4px solid var(--color-primary);
+    transition: transform var(--transition-speed),
+    box-shadow var(--transition-speed);
+}
+
+.school-stats > div:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px var(--color-light);
+}
+
+.school-stats dt {
+    font-weight: 600;
+    color: var(--color-secondary);
+    font-size: 0.95rem;
+}
+
+.school-stats dd {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: var(--color-primary);
+}
+
+@media (min-width: 600px) {
+    .school-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+.person-list {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-lg);
+    margin-top: var(--space-lg);
+}
+
+.person-list dt {
+    background-color: var(--color-primary);
+    color: var(--color-text-light);
+    padding: var(--space-md);
+    font-size: 1.2rem;
+    font-weight: 700;
+    border-radius: var(--radius) var(--radius) 0 0;
+}
+
+.person-list dd {
+    margin: 0;
+    padding: var(--space-md);
+    background-color: #fff;
+    border-radius: 0 0 var(--radius) var(--radius);
+    box-shadow: 0 4px 10px var(--color-light);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+}
+
+.person-list dd a {
+    color: var(--color-primary);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.person-list dd a:hover {
+    text-decoration: underline;
+}
+
+.person-list dd p {
+    margin: 0;
+    font-size: 0.95rem;
+    color: var(--color-secondary);
+}
+
+
+.person-list dd p:nth-child(2)::after {
+    content: "";
+    display: block;
+    height: 1px;
+    background-color: var(--color-light);
+    margin: var(--space-sm) 0;
+}
+
+.person-list__no-role {
+    font-style: italic;
+    color: var(--color-medium);
+    margin-top: var(--space-sm);
+}
+
+@media (min-width: 700px) {
+    .person-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 1000px) {
+    .person-list {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+.info-cours {
+    margin-top: 1rem;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 0.75rem 1.5rem;
+    margin-bottom: 4rem;
+}
+
+.info-cours {
+    margin-top: 1.5rem;
+    padding: 1.5rem;
+    background-color: #f9fafc;
+    border-left: 4px solid #194fc6;
+    border-radius: 6px;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 0.75rem 1.5rem;
+}
+
+.info-cours dt {
+    font-weight: 600;
+    color: #194fc6;
+    align-self: start;
+}
+
+.info-cours dd {
+    margin: 0;
+    color: #222;
+}
+
+.info-cours time {
+    font-variant-numeric: tabular-nums;
+    background-color: #eef2ff;
+    padding: 0.15rem 0.4rem;
+    border-radius: 4px;
+    display: inline-block;
+}
+
+.info-cours dd:last-child {
+    font-weight: 600;
+}
+
+@media (max-width: 600px) {
+    .info-cours {
+        grid-template-columns: 1fr;
+    }
+
+    .info-cours dt {
+        margin-top: 0.75rem;
+    }
+}
