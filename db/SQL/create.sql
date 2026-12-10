@@ -226,10 +226,8 @@ CREATE TABLE attendances
 
 CREATE TABLE school_info
 (
-    id                    BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
-    phone                 VARCHAR(30),
+    id                     BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+    phone                  VARCHAR(30),
     current_school_year_id BIGINT UNSIGNED,
     FOREIGN KEY (current_school_year_id) REFERENCES school_years (id)
 );
-
-

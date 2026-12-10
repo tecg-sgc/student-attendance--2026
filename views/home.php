@@ -1,3 +1,5 @@
+<?php include __DIR__.'/partials/head.php' ?>
+
 
 <main class="page-main">
     <h1>Page d’accueil</h1>
@@ -36,3 +38,6 @@
         </dl>
     </section>
 </main>
+
+<?php include __DIR__.'/partials/nav.php' ?>
+<?php include __DIR__.'/partials/footer.php' ?>

@@ -1,3 +1,4 @@
+<?php include __DIR__.'/../partials/head.php' ?>
 <main class="page-main">
     <h1>Prendre les présences : Séance 11</h1>
     <section>
@@ -141,3 +142,6 @@
     <button class="randomStudentBtn hidden">Choisir un·e étudiant·e</button>
     <p class="currentStudent hidden"></p>
 </main>
+
+<?php include __DIR__.'/../partials/nav.php' ?>
+<?php include __DIR__.'/../partials/footer.php' ?>
