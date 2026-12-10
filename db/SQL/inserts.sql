@@ -150,20 +150,20 @@ VALUES ('7340109162', 'Delvaux', 'Camille', 'camille.delvaux@student.hepl.be'),
        ('7340106269', 'Dethier', 'Margaux', 'margaux.dethier@student.hepl.be');
 
 INSERT INTO student_group(group_id, student_id)
-VALUES ((SELECT id FROM `groups` WHERE code LIKE '%202%'), (SELECT id FROM students WHERE first_name LIKE 'Alyssa')),
-       ((SELECT id FROM `groups` WHERE code LIKE '%202%'), (SELECT id FROM students WHERE first_name LIKE 'Chiara')),
-       ((SELECT id FROM `groups` WHERE code LIKE '%202%'), (SELECT id FROM students WHERE first_name LIKE 'Isabella')),
-       ((SELECT id FROM `groups` WHERE code LIKE '%202%'), (SELECT id FROM students WHERE first_name LIKE 'Amina')),
-       ((SELECT id FROM `groups` WHERE code LIKE '%202%'), (SELECT id FROM students WHERE first_name LIKE 'Jennifer')),
-       ((SELECT id FROM `groups` WHERE code LIKE '%202%'), (SELECT id FROM students WHERE first_name LIKE 'Wassila')),
-       ((SELECT id FROM `groups` WHERE code LIKE '%202%'), (SELECT id FROM students WHERE first_name LIKE 'Assia')),
+VALUES ((SELECT id FROM `groups` WHERE code LIKE '%202%'), (SELECT id FROM students WHERE first_name LIKE 'Camille')),
+       ((SELECT id FROM `groups` WHERE code LIKE '%202%'), (SELECT id FROM students WHERE first_name LIKE 'Sofia')),
+       ((SELECT id FROM `groups` WHERE code LIKE '%202%'), (SELECT id FROM students WHERE first_name LIKE 'Léa')),
+       ((SELECT id FROM `groups` WHERE code LIKE '%202%'), (SELECT id FROM students WHERE first_name LIKE 'Nora')),
+       ((SELECT id FROM `groups` WHERE code LIKE '%202%'), (SELECT id FROM students WHERE first_name LIKE 'Clara')),
+       ((SELECT id FROM `groups` WHERE code LIKE '%202%'), (SELECT id FROM students WHERE first_name LIKE 'Inès')),
+       ((SELECT id FROM `groups` WHERE code LIKE '%202%'), (SELECT id FROM students WHERE first_name LIKE 'Manon')),
 
-       ((SELECT id FROM `groups` WHERE code LIKE '%201%'), (SELECT id FROM students WHERE first_name LIKE 'Noah')),
-       ((SELECT id FROM `groups` WHERE code LIKE '%201%'), (SELECT id FROM students WHERE first_name LIKE 'Edyta')),
-       ((SELECT id FROM `groups` WHERE code LIKE '%201%'), (SELECT id FROM students WHERE first_name LIKE 'Eliott')),
-       ((SELECT id FROM `groups` WHERE code LIKE '%201%'), (SELECT id FROM students WHERE first_name LIKE 'Laurine')),
-       ((SELECT id FROM `groups` WHERE code LIKE '%201%'), (SELECT id FROM students WHERE first_name LIKE 'Marie')),
-       ((SELECT id FROM `groups` WHERE code LIKE '%201%'), (SELECT id FROM students WHERE first_name LIKE 'Laura'))
+       ((SELECT id FROM `groups` WHERE code LIKE '%201%'), (SELECT id FROM students WHERE first_name LIKE 'Yasmine')),
+       ((SELECT id FROM `groups` WHERE code LIKE '%201%'), (SELECT id FROM students WHERE first_name LIKE 'Théo')),
+       ((SELECT id FROM `groups` WHERE code LIKE '%201%'), (SELECT id FROM students WHERE first_name LIKE 'Lucas')),
+       ((SELECT id FROM `groups` WHERE code LIKE '%201%'), (SELECT id FROM students WHERE first_name LIKE 'Emma')),
+       ((SELECT id FROM `groups` WHERE code LIKE '%201%'), (SELECT id FROM students WHERE first_name LIKE 'Jade')),
+       ((SELECT id FROM `groups` WHERE code LIKE '%201%'), (SELECT id FROM students WHERE first_name LIKE 'Alice'))
 ;
 
 
@@ -356,7 +356,5 @@ INSERT INTO school_info (phone, current_school_year_id)
 VALUES (' +32 (0)4 279 75 00', 1);
 
 COMMIT;
-
-
 
 
