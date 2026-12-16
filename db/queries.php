@@ -10,3 +10,14 @@ function getAllStudents(): ?array
     }
     return null;
 }
+
+function getAllTeachersInfo(): ?array
+{
+    global $pdo;
+    try {
+        return $pdo->query('SELECT * FROM teachers')->fetchAll();
+    } catch (PDOException $e) {
+        echo $e->getMessage();
+    }
+    return null;
+}

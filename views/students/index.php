@@ -18,9 +18,7 @@
                 </dd>
             </div>
         <?php endforeach; ?>
-
     </dl>
-
 </main>
 
 <?php include __DIR__ . '/../partials/nav.php' ?>
