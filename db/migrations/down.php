@@ -20,6 +20,7 @@ function down(): void
                 DROP TABLE IF EXISTS students;
                 DROP TABLE IF EXISTS teachers;
                 DROP TABLE IF EXISTS school_years;
+COMMIT;
 sql;
         $pdo->exec($stm);
     } catch (PDOException $exception) {

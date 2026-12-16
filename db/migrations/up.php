@@ -223,6 +223,7 @@ CREATE TABLE school_info
     current_school_year_id BIGINT UNSIGNED,
     FOREIGN KEY (current_school_year_id) REFERENCES school_years (id)
 );
+COMMIT;
 sql;
 
     $pdo->exec($stm);
